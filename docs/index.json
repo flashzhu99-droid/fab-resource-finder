@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T04:17:33+00:00",
-  "collector": "FAB Resource Finder V1.0",
-  "count": 79,
+  "generated_at": "2026-12-05T09:50:28+00:00",
+  "collector": "FAB Resource Finder V1.2 / PanSou bridge",
+  "count": 80,
   "records": [
     {
       "id": "e556a4d197b701af929f847c",
@@ -1188,6 +1188,35 @@
       "first_seen": "2026-11-01T08:12:45+00:00",
       "last_seen": "2026-12-04T04:17:33+00:00",
       "status": "待验证"
+    },
+    {
+      "id": "d01b62b209db097d23c4075d",
+      "share_url": "https://pan.quark.cn/s/3fc063c75497",
+      "provider": "夸克网盘",
+      "title": "123.洁净厂房施工组织方案.zip",
+      "description": "公开来源：plugin:melost；搜索词：洁净厂房。结果未经有效性或版权复核。",
+      "source_url": "",
+      "extraction_code": "",
+      "category": "洁净空调",
+      "doc_type": "其他资料",
+      "origin": "PanSou公开资源候选",
+      "first_seen": "2026-12-05T09:50:09+00:00",
+      "last_seen": "2026-12-05T09:50:09+00:00",
+      "status": "待验证",
+      "search_keyword": "洁净厂房",
+      "search_source": "plugin:melost"
     }
-  ]
+  ],
+  "discovery": {
+    "searched": 6,
+    "answered": 6,
+    "upstream_links": 1,
+    "upstream_hits": 1,
+    "qualified_candidates": 1,
+    "new_candidates": 1,
+    "searches_without_share_groups": 0,
+    "errors": [],
+    "link_status": "unverified",
+    "source": "all"
+  }
 }
