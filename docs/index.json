@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T11:58:05+00:00",
-  "collector": "FAB Resource Finder V1.0",
+  "generated_at": "2026-12-06T09:30:27+00:00",
+  "collector": "FAB Resource Finder V1.2 / PanSou bridge",
   "count": 80,
   "records": [
     {
@@ -1204,5 +1204,17 @@
       "last_seen": "2026-12-05T11:58:05+00:00",
       "status": "待验证"
     }
-  ]
+  ],
+  "discovery": {
+    "searched": 6,
+    "answered": 6,
+    "upstream_links": 179,
+    "upstream_hits": 179,
+    "qualified_candidates": 43,
+    "new_candidates": 0,
+    "searches_without_share_groups": 0,
+    "errors": [],
+    "link_status": "unverified",
+    "source": "all"
+  }
 }
