@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T18:11:59+00:00",
-  "collector": "FAB Resource Finder V1.0",
-  "count": 83,
+  "generated_at": "2026-12-11T17:11:50+00:00",
+  "collector": "FAB Resource Finder V1.2 / PanSou bridge",
+  "count": 84,
   "records": [
     {
       "id": "e556a4d197b701af929f847c",
@@ -1248,6 +1248,35 @@
       "first_seen": "2026-12-10T16:00:05+00:00",
       "last_seen": "2026-12-10T18:11:59+00:00",
       "status": "待验证"
+    },
+    {
+      "id": "36e52ca6a8343474fccd50cf",
+      "share_url": "https://pan.quark.cn/s/1c178d849f18",
+      "provider": "夸克网盘",
+      "title": "半导体厂务",
+      "description": "公开来源：plugin:miosou；搜索词：半导体厂务。结果未经有效性或版权复核。",
+      "source_url": "",
+      "extraction_code": "",
+      "category": "半导体厂务综合",
+      "doc_type": "其他资料",
+      "origin": "PanSou公开资源候选",
+      "first_seen": "2026-12-11T17:11:32+00:00",
+      "last_seen": "2026-12-11T17:11:32+00:00",
+      "status": "待验证",
+      "search_keyword": "半导体厂务",
+      "search_source": "plugin:miosou"
     }
-  ]
+  ],
+  "discovery": {
+    "searched": 6,
+    "answered": 6,
+    "upstream_links": 7,
+    "upstream_hits": 7,
+    "qualified_candidates": 4,
+    "new_candidates": 1,
+    "searches_without_share_groups": 0,
+    "errors": [],
+    "link_status": "unverified",
+    "source": "all"
+  }
 }
