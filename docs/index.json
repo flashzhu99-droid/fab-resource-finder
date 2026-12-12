@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T19:34:35+00:00",
-  "collector": "FAB Resource Finder V1.0",
-  "count": 84,
+  "generated_at": "2026-12-12T16:07:08+00:00",
+  "collector": "FAB Resource Finder V1.2 / PanSou bridge",
+  "count": 85,
   "records": [
     {
       "id": "e556a4d197b701af929f847c",
@@ -1263,6 +1263,35 @@
       "first_seen": "2026-12-11T17:11:32+00:00",
       "last_seen": "2026-12-11T19:34:35+00:00",
       "status": "待验证"
+    },
+    {
+      "id": "4e4f65a4a6cd08691cea0375",
+      "share_url": "https://pan.quark.cn/s/0a66d3132682",
+      "provider": "夸克网盘",
+      "title": "气瓶柜",
+      "description": "公开来源：plugin:miosou；搜索词：气瓶柜。结果未经有效性或版权复核。",
+      "source_url": "",
+      "extraction_code": "",
+      "category": "GDS特气",
+      "doc_type": "其他资料",
+      "origin": "PanSou公开资源候选",
+      "first_seen": "2026-12-12T16:06:35+00:00",
+      "last_seen": "2026-12-12T16:06:35+00:00",
+      "status": "待验证",
+      "search_keyword": "气瓶柜",
+      "search_source": "plugin:miosou"
     }
-  ]
+  ],
+  "discovery": {
+    "searched": 6,
+    "answered": 6,
+    "upstream_links": 154,
+    "upstream_hits": 154,
+    "qualified_candidates": 43,
+    "new_candidates": 1,
+    "searches_without_share_groups": 0,
+    "errors": [],
+    "link_status": "unverified",
+    "source": "all"
+  }
 }
