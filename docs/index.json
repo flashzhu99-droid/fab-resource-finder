@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T10:35:15+00:00",
-  "collector": "FAB Resource Finder V1.0",
-  "count": 87,
+  "generated_at": "2026-12-22T08:00:34+00:00",
+  "collector": "FAB Resource Finder V1.2 / PanSou bridge",
+  "count": 89,
   "records": [
     {
       "id": "e556a4d197b701af929f847c",
@@ -1308,6 +1308,52 @@
       "first_seen": "2026-12-15T20:54:40+00:00",
       "last_seen": "2026-12-21T10:35:15+00:00",
       "status": "待验证"
+    },
+    {
+      "id": "de2b005abbb68b33ae92e488",
+      "share_url": "https://pan.quark.cn/s/d36e9f6d6ab3",
+      "provider": "夸克网盘",
+      "title": "城市行者-旅行摄影城市风光实战课程EDI",
+      "description": "公开来源：plugin:melost；搜索词：EDI。结果未经有效性或版权复核。",
+      "source_url": "",
+      "extraction_code": "",
+      "category": "UPW超纯水",
+      "doc_type": "其他资料",
+      "origin": "PanSou公开资源候选",
+      "first_seen": "2026-12-22T08:00:02+00:00",
+      "last_seen": "2026-12-22T08:00:02+00:00",
+      "status": "待验证",
+      "search_keyword": "EDI",
+      "search_source": "plugin:melost"
+    },
+    {
+      "id": "d41f2d9b3310dc86cde9ef3c",
+      "share_url": "https://pan.quark.cn/s/5a6623435cf9",
+      "provider": "夸克网盘",
+      "title": "\"城市行者\"旅行摄影城市风光实战课程EDI",
+      "description": "公开来源：plugin:melost；搜索词：EDI。结果未经有效性或版权复核。",
+      "source_url": "",
+      "extraction_code": "",
+      "category": "UPW超纯水",
+      "doc_type": "其他资料",
+      "origin": "PanSou公开资源候选",
+      "first_seen": "2026-12-22T08:00:02+00:00",
+      "last_seen": "2026-12-22T08:00:02+00:00",
+      "status": "待验证",
+      "search_keyword": "EDI",
+      "search_source": "plugin:melost"
     }
-  ]
+  ],
+  "discovery": {
+    "searched": 6,
+    "answered": 6,
+    "upstream_links": 179,
+    "upstream_hits": 179,
+    "qualified_candidates": 40,
+    "new_candidates": 2,
+    "searches_without_share_groups": 0,
+    "errors": [],
+    "link_status": "unverified",
+    "source": "all"
+  }
 }
