@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T10:24:20+00:00",
-  "collector": "FAB Resource Finder V1.0",
-  "count": 89,
+  "generated_at": "2026-12-25T08:10:06+00:00",
+  "collector": "FAB Resource Finder V1.2 / PanSou bridge",
+  "count": 91,
   "records": [
     {
       "id": "e556a4d197b701af929f847c",
@@ -1338,6 +1338,52 @@
       "first_seen": "2026-12-22T08:00:02+00:00",
       "last_seen": "2026-12-24T10:24:20+00:00",
       "status": "待验证"
+    },
+    {
+      "id": "f010cc55f2b916e532d69513",
+      "share_url": "https://pan.quark.cn/s/9a6d9dd14141",
+      "provider": "夸克网盘",
+      "title": "城市行者-旅行摄影城市风光实战课程EDI",
+      "description": "公开来源：tg:leoziyuan；搜索词：EDI。结果未经有效性或版权复核。",
+      "source_url": "",
+      "extraction_code": "",
+      "category": "UPW超纯水",
+      "doc_type": "其他资料",
+      "origin": "PanSou公开资源候选",
+      "first_seen": "2026-12-25T08:09:41+00:00",
+      "last_seen": "2026-12-25T08:09:41+00:00",
+      "status": "待验证",
+      "search_keyword": "EDI",
+      "search_source": "tg:leoziyuan"
+    },
+    {
+      "id": "00db255ea7153c26e4b775d5",
+      "share_url": "https://pan.quark.cn/s/b7ee561ea86b",
+      "provider": "夸克网盘",
+      "title": "爸爸，我想告诉你 Ayah, Aku Mau Cerita…(2026)",
+      "description": "公开来源：plugin:yunso；搜索词：MAU。结果未经有效性或版权复核。",
+      "source_url": "",
+      "extraction_code": "",
+      "category": "洁净空调",
+      "doc_type": "其他资料",
+      "origin": "PanSou公开资源候选",
+      "first_seen": "2026-12-25T08:09:59+00:00",
+      "last_seen": "2026-12-25T08:09:59+00:00",
+      "status": "待验证",
+      "search_keyword": "MAU",
+      "search_source": "plugin:yunso"
     }
-  ]
+  ],
+  "discovery": {
+    "searched": 6,
+    "answered": 6,
+    "upstream_links": 140,
+    "upstream_hits": 140,
+    "qualified_candidates": 60,
+    "new_candidates": 2,
+    "searches_without_share_groups": 0,
+    "errors": [],
+    "link_status": "unverified",
+    "source": "all"
+  }
 }
